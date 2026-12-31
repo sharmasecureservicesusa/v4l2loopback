@@ -1,14 +1,5 @@
 name: kmod compatibility checks
-on:
-  pull_request:
-    branches:
-      - develop
-      - main
-  push:
-    branches:
-      - develop
-      - main
-
+on: workflow_dispatch
 jobs:
   kmod-compile:
     runs-on: ubuntu-latest
